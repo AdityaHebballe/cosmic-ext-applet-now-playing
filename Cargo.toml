@@ -15,7 +15,7 @@ imagesize = "0.13.0"
 
 [dependencies.libcosmic]
 git = "https://github.com/pop-os/libcosmic.git"
-rev = "dd108aa99d7306110eef06da43eafc109e1ab151"
+rev = "be7937d5c2495d002311709d0e68c3f8f845265a"
 default-features = false
 features = ["applet", "wayland", "dbus-config"]
 
