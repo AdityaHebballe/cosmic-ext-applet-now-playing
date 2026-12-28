@@ -20,8 +20,8 @@
     {
         "type": "git",
         "url": "https://github.com/pop-os/libcosmic",
-        "commit": "b126d48f19c658ee51058606ef1d65f783c9e74d",
-        "dest": "flatpak-cargo/git/libcosmic-b126d48"
+        "commit": "a5384bcb2d12bd392304f62f4f6c71934451aec8",
+        "dest": "flatpak-cargo/git/libcosmic-a5384bc"
     },
     {
         "type": "git",
@@ -50,8 +50,8 @@
     {
         "type": "git",
         "url": "https://github.com/pop-os/cosmic-settings-daemon",
-        "commit": "966416c83285324d54fb9c5addbcd1e0cd393b86",
-        "dest": "flatpak-cargo/git/cosmic-settings-daemon-966416c"
+        "commit": "3d59df249e60b35e1d238f91ca6a698ac3f00e71",
+        "dest": "flatpak-cargo/git/cosmic-settings-daemon-3d59df2"
     },
     {
         "type": "git",
@@ -924,7 +924,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-b126d48/iced/build_helpers\" \"cargo/vendor/build_helpers\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-a5384bc/iced/build_helpers\" \"cargo/vendor/build_helpers\""
         ]
     },
     {
@@ -1409,7 +1409,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-b126d48/cosmic-config\" \"cargo/vendor/cosmic-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-a5384bc/cosmic-config\" \"cargo/vendor/cosmic-config\""
         ]
     },
     {
@@ -1445,7 +1445,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-b126d48/cosmic-config-derive\" \"cargo/vendor/cosmic-config-derive\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-a5384bc/cosmic-config-derive\" \"cargo/vendor/cosmic-config-derive\""
         ]
     },
     {
@@ -1535,7 +1535,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-settings-daemon-966416c/config\" \"cargo/vendor/cosmic-settings-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-settings-daemon-3d59df2/config\" \"cargo/vendor/cosmic-settings-config\""
         ]
     },
     {
@@ -3257,7 +3257,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-b126d48/iced/core\" \"cargo/vendor/iced_core\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-a5384bc/iced/core\" \"cargo/vendor/iced_core\""
         ]
     },
     {
@@ -3311,7 +3311,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-b126d48/iced/futures\" \"cargo/vendor/iced_futures\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-a5384bc/iced/futures\" \"cargo/vendor/iced_futures\""
         ]
     },
     {
